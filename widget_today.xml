@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widgetRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="#111111">
+<TextView android:id="@+id/widgetTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="СЕГОДНЯ" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="14sp" />
+<TextView android:id="@+id/widgetBody" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text="Открой приложение и добавь уроки" android:textColor="#EEEEEE" android:textSize="13sp" android:paddingTop="8dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="РАСПИСАНИЕ 6А" android:textColor="#888888" android:textSize="10sp" />
+</LinearLayout>
